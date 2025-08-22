@@ -1,6 +1,5 @@
 #  Conversor Decimal ⇄ Binário | IFCE Umirim
 
-![Screenshot da Aplicação](assets/screenshot.png)
 
 ## 📝 Descrição
 
@@ -62,4 +61,5 @@ python conversor.py
 Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ---
+
 Desenvolvido com ❤️ por **Victor Manuel**.
